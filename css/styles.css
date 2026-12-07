@@ -1,0 +1,70 @@
+/* div p{
+  background-color: yellow;
+  color:red;
+  font-size: 20px;
+  text-align: center;
+} */
+
+body{
+  background-color: white;
+}
+.h1color{
+  text-align: center;
+  color: brown;
+  /* font-family: cursive; */
+}
+img{
+  border:15px solid;
+  border-color: brown;
+  margin:25px;
+}
+
+h2{
+  color:brown;
+  /* font-family: cursive; */
+}
+h1,h2{
+  font-family: cursive;
+}
+p{
+  font-family: sans-serif;
+}
+#description{
+  padding: 5px;
+  border:15px;
+}
+
+ .ingredients-section{
+   background-color: white;
+   padding:5px;
+ }
+ .ingredients-section > ul{
+   color: brown;
+   padding:20px;
+ }
+ a{
+   color:green;
+   list-style: none;
+ }
+
+ #more-recipes > ul{
+   list-style:none;
+ }
+/* CSS Project
+To complete the CSS section of your tech prep work, you will need to style the HTML page you created in the HTML project. If you were unable to complete that project, the starter code below has been provided for you.
+
+The website does not need to look perfect, but you should be able to demonstrate your understanding of the CSS concepts you have learned so far.
+
+Requirements
+There are no strict requirements for what your final page should look like, but here are some guidelines and suggestions to get you started:
+
+Give the <body> a background-color.
+Use a type selector to target the <h1> element. Center the text and give it a color.
+Give the <img> a border and use margin to give it some space.
+Use a type selector to target all <h2> elements and change their color.
+Use an ID selector to target the #description div. Give it a padding and a border.
+Use a class selector to target the .ingredients-section. Give it a background-color and padding.
+Target the <li> elements within the .ingredients-section and change their color.
+Target the <a> elements and change their color. Try to remove the underline as well.
+Experiment with different font-family values for your headings and paragraphs.
+Use the descendant combinator to target the <ul> inside the #more-recipes div and remove the bullet points. */
